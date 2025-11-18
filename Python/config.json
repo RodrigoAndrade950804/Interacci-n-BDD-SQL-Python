@@ -1,0 +1,6 @@
+{
+    "sql_server": {
+      "user": "pythonconect",
+      "password": "UDLA"
+    }
+}
